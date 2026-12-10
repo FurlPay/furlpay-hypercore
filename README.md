@@ -166,7 +166,16 @@ cargo clippy --all-targets    # clean
 cargo doc --open
 ```
 
-Requires Rust 1.75+. No dependencies, so `cargo build` needs no network.
+Requires Rust 1.75+. No dependencies, so `cargo build` needs no network. The
+MSRV is verified, not assumed: `cargo +1.75.0 test` passes the full suite.
+
+CI runs the matrix on Linux, Windows, and macOS against both `stable` and
+`1.75`, with `-D warnings` on clippy. **The CI jobs in this repository do not
+currently run** — GitHub Actions is disabled org-wide by an account billing
+lock, so every job fails in four seconds without starting a runner. That is an
+account issue, not a code issue, and it affects every FurlPay repository.
+Until it is resolved, the numbers and pass counts above come from local runs on
+Windows; treat the Linux and macOS columns as unverified.
 
 ## Status
 

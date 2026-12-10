@@ -1,0 +1,37 @@
+[package]
+name = "furlpay-hypercore"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Deterministic price-time matching engine for FurlPay HyperCore"
+license = "Apache-2.0"
+repository = "https://github.com/FurlPay/furlpay-hypercore"
+readme = "README.md"
+keywords = ["trading", "matching-engine", "orderbook", "exchange"]
+categories = ["finance"]
+
+[dependencies]
+
+[dev-dependencies]
+
+# The benchmark is a plain binary rather than a libtest bench harness, so it
+# runs on stable without `#![feature(test)]`. It lives in `src/bin/` so Cargo
+# does not also pick it up as a `benches/` target.
+[[bin]]
+name = "bench-throughput"
+path = "src/bin/bench-throughput.rs"
+test = false
+bench = false
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+
+[profile.bench]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = true
+

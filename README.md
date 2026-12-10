@@ -1,5 +1,12 @@
 # furlpay-hypercore
 
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Zero dependencies](https://img.shields.io/badge/Zero%20dependencies-4C1?style=flat-square)
+![No unsafe](https://img.shields.io/badge/unsafe-forbidden-4C1?style=flat-square)
+![Tests](https://img.shields.io/badge/tests-77%20passing-4C1?style=flat-square)
+![MSRV](https://img.shields.io/badge/MSRV-1.75-000000?style=flat-square&logo=rust&logoColor=white)
+![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)
+
 A deterministic price-time matching engine, written as a pure state machine.
 
 Zero dependencies. No `unsafe`. 77 tests. Measured, not asserted.
